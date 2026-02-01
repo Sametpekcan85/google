@@ -1,0 +1,2 @@
+# google
+gizlilik politikası
